@@ -1,16 +1,20 @@
-## Hi there 👋
+# Derek Laubach
 
-<!--
-**dmlaubach/dmlaubach** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Analytics Engineer and Finance Data Architect based in Sondrio, Italy. 15+ years building governed reporting and data platforms for global investment teams — most recently modernising legacy reporting for an Italian financial institution, before that leading investment data analytics at Empower in Denver (Global Private Equity Model, switchable-currency reporting engine, Capital IQ / Bloomberg data integration).
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Production BI & reporting:** Power BI (DAX), Qlik Sense, Tableau, Alteryx, advanced Excel/DAX
+- **Data modelling:** dimensional / star-schema design, governed transformation layers, data-quality testing, KPI frameworks with business users
+- **SQL:** complex extraction, normalisation and reconciliation across financial datasets
+- **Modern data stack:** dbt Developer and SnowPro Core certified — currently building production-style dbt + Snowflake projects to pair with my finance reporting background
+
+## Certifications
+
+SnowPro Core · dbt Certified Developer · Microsoft BI Analyst · Qlik Sense Architect · Alteryx Core
+
+## Availability
+
+Remote B2B contracts via P.IVA (VAT registered, Italy). Analytics engineering, reporting specialist and data analyst roles, with some US-hours overlap.
+
+📍 Sondrio, Italy · [LinkedIn](https://www.linkedin.com/in/derek-laubach) · dmlaubach@gmail.com
