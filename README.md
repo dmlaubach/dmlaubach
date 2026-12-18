@@ -7,7 +7,7 @@ Senior Analytics Engineer and Finance Data Architect based in Sondrio, Italy. 15
 - **Production BI & reporting:** Power BI (DAX), Qlik Sense, Tableau, Alteryx, advanced Excel/DAX
 - **Data modelling:** dimensional / star-schema design, governed transformation layers, data-quality testing, KPI frameworks with business users
 - **SQL:** complex extraction, normalisation and reconciliation across financial datasets
-- **Modern data stack:** dbt Developer and SnowPro Core certified — currently building production-style dbt + Snowflake projects to pair with my finance reporting background
+- **Modern data stack:** dbt Developer and SnowPro Core certified — built [finance-analytics-dbt](https://github.com/dmlaubach/finance-analytics-dbt), a production-shaped portfolio warehouse (staging/intermediate/marts, SCD2 snapshot, reconciliation tests) pairing the modern stack with my finance reporting background
 
 ## Certifications
 
